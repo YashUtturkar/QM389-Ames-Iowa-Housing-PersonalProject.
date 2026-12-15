@@ -1,0 +1,51 @@
+{
+  "best": "Random Forest (raw target)",
+  "results": [
+    {
+      "model": "Linear Regression (raw target)",
+      "cv_mae": 21996.967501620093,
+      "params": {},
+      "mae": 21842.98813731824,
+      "rmse": 36228.294056327206,
+      "r2": 0.8288874221539749
+    },
+    {
+      "model": "Linear Regression (log target)",
+      "cv_mae": 20452.098374839294,
+      "params": {},
+      "mae": 19373.35083013625,
+      "rmse": 30059.670404634162,
+      "r2": 0.8821974762965652
+    },
+    {
+      "model": "Random Forest (raw target)",
+      "cv_mae": 20125.929315230376,
+      "params": {
+        "regressor__randomforestregressor__max_depth": null,
+        "regressor__randomforestregressor__min_samples_leaf": 1
+      },
+      "mae": 18189.072765003264,
+      "rmse": 28450.78608180125,
+      "r2": 0.8944702993317337
+    },
+    {
+      "model": "Random Forest (log target)",
+      "cv_mae": 20566.766124856596,
+      "params": {
+        "regressor__randomforestregressor__max_depth": null,
+        "regressor__randomforestregressor__min_samples_leaf": 1
+      },
+      "mae": 18148.601243095276,
+      "rmse": 28767.454991260627,
+      "r2": 0.8921080480385862
+    }
+  ],
+  "skew": 1.8828757597682129,
+  "log_skew": 0.12134661989685329,
+  "cutoff": 340037.5,
+  "outliers": 61,
+  "outlier_median_quality": 9.0,
+  "outlier_median_area": 2364.0,
+  "median_area": 1464.0,
+  "median_quality": 6.0
+}
